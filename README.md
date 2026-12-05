@@ -156,6 +156,7 @@
 | [**Formware STL Repair**](https://formware.co/) | Freeware | Browser | Free | STL | Web-based upload and repair; identifies unclosed shells and non-manifold edges |
 | [**Admesh**](https://github.com/admesh/admesh) | GPL-2.0 | Linux / Mac (CLI) | Free | STL | Command-line STL analyzer and repair; finds and fixes bad facets, degenerate faces |
 | [**JustFixSTL**](https://www.justfixstl.com/) | Freeware | Browser | Free | STL, OBJ, PLY | Online mesh repair; fixes non-manifold edges, normals, holes; no upload required |
+| [**StepSTLTools**](https://stepstltools.com/) | Freeware | Web (Browser) | Free | STEP, STP, STL, OBJ | Browser-local OpenCASCADE WebAssembly STEP-to-STL/OBJ conversion, non-manifold edge & normal repair, and watertightness check |
 
 ---
 
