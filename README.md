@@ -350,6 +350,7 @@
 | [**gcode.ws**](https://gcode.ws/) | G-code viewer | Browser | Free | Web-based G-code visualization; layer-by-layer preview; travel moves, extrusion analysis |
 | [**Filameter**](https://filameter.io/) | Cost calculator | Browser | Free | Estimates filament usage and cost from STL; basic slicer simulation |
 | [**Filwiz**](https://filwiz.com/) | Filament cost calculator | Browser | Free | Density-based filament calculator; compares materials |
+| [**FilamentQuote**](https://filamentquote.com/) | Batch cost calculator | Browser | Free | Reads slicer estimates from G-code and prices a partially filled final plate separately |
 | [**Lithophane Generator**](https://lithophanemaker.com/) | Image-to-STL | Browser | Free | Converts photos to lithophane 3D models; adjustable thickness, curves |
 | [**SVG to STL**](https://svg2stl.com/) | 2D-to-3D conversion | Browser | Free | Extrudes SVG paths to 3D; adjustable extrusion depth |
 | [**Image to Lithophane**](https://itslitho.com/) | Image processing | Browser | Free | Online lithophane generator; flat, curved, cylindrical shapes |
