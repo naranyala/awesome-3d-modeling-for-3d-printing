@@ -355,6 +355,7 @@
 | [**Image to Lithophane**](https://itslitho.com/) | Image processing | Browser | Free | Online lithophane generator; flat, curved, cylindrical shapes |
 | [**STL Volume Calculator**](https://make.bernis.dev/) | Volume calculator | Browser | Free | Calculates volume, surface area, bounding box from STL |
 | [**3D Model Metrics**](https://3d-model-metrics.netlify.app/) | Model analysis | Browser | Free | Analyzes wall thickness, dimensions, triangle count, manifold errors |
+| [**SliceDock**](https://slicedock.com/3mf-to-stl/) | File conversion, viewer, Gridfinity | Browser | Free (local processing) | Client-side 3MF/GLB/OBJ to STL converter, mesh repair checker, and Gridfinity drawer planner via WebAssembly with no server upload |
 
 ---
 
