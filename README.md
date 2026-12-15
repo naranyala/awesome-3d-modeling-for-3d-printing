@@ -113,6 +113,7 @@
 | [**build123d**](https://github.com/gumyr/build123d) | Python | OpenCASCADE | Pythonic API for solid modeling; algebraic operations; integrates with OCP |
 | [**DeclaraCAD**](https://declarecad.com/) | Python + Enaml | OpenCASCADE | GUI-based code CAD; parametric modeling with Python scripts |
 | [**SDF (Python)**](https://github.com/fogleman/sdf) | Python | N/A (SDF generation) | Implicit modeling via signed distance functions; mesh export |
+| [**openSolid**](https://github.com/winterlzd/openSolid) | Python SDK / CLI | OCCT (exact geometry) | Parametric CAD prototype for Windows, macOS and Linux with STL and 3MF export. License and pricing unspecified. |
 
 ### Beginner-Friendly
 
