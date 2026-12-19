@@ -121,6 +121,7 @@
 | [**Tinkercad**](https://www.tinkercad.com/) | Browser | Free | STL, OBJ, SVG, GLB | Browser-based; shape grouping, hole tool, alignment; Codeblocks for programmatic design; integrates with Thingiverse |
 | [**SketchUp Free**](https://app.sketchup.com/) | Browser | Free (web); Pro: ~$300/yr | SKP, STL (Pro), PNG | Push/pull modeling; 3D Warehouse library; extensions (Pro); used in architecture and woodworking |
 | [**3D Slash**](https://www.3dslash.net/) | Browser / Win / Mac / Linux | Free; Paid: ~$24/yr | STL, OBJ, PLY | Block-based modeling (voxel-like); Minecraft-inspired interface; designed for education |
+| [**Sculta Studio**](https://sculta.org/) | Browser | Free local editor and export; optional cloud generation uses credits | STL, 3MF, STEP, OBJ, GLB | Parametric part templates with editable dimensions, live preview, and local export without an account |
 | [**SelfCAD**](https://www.selfcad.com/) | Browser | Free (limited); Paid: ~$19.99/mo | STL, OBJ, 3MF | All-in-one modeling + slicing; guided tutorials; targets beginners and intermediate users |
 
 ---
