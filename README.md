@@ -353,6 +353,7 @@
 | [**Lithophane Generator**](https://lithophanemaker.com/) | Image-to-STL | Browser | Free | Converts photos to lithophane 3D models; adjustable thickness, curves |
 | [**SVG to STL**](https://svg2stl.com/) | 2D-to-3D conversion | Browser | Free | Extrudes SVG paths to 3D; adjustable extrusion depth |
 | [**Image to Lithophane**](https://itslitho.com/) | Image processing | Browser | Free | Online lithophane generator; flat, curved, cylindrical shapes |
+| [**CarveRelief Lithophane Maker**](https://carverelief.com/tools/lithophane-maker) | Image-to-STL | Browser | Free (no sign-in) | Creates flat or curved photo lithophanes with adjustable wall thickness and an integrated base |
 | [**STL Volume Calculator**](https://make.bernis.dev/) | Volume calculator | Browser | Free | Calculates volume, surface area, bounding box from STL |
 | [**3D Model Metrics**](https://3d-model-metrics.netlify.app/) | Model analysis | Browser | Free | Analyzes wall thickness, dimensions, triangle count, manifold errors |
 
