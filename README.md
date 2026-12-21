@@ -165,6 +165,7 @@
 |------|-------------|----------------|---------|----------|-------------|
 | [**Meshy**](https://www.meshy.ai/) | Text prompt, single image | GLB, FBX, OBJ, STL | Free (credits/day); Paid: ~$24/mo | Web / API | Text-to-3D and image-to-3D; PBR texture generation; topology controls; generation in < 2 min |
 | [**Tripo AI**](https://www.tripo3d.ai/) | Text prompt, single image | GLB, FBX, STL, OBJ | Free (600 credits/mo); Paid: ~$19/mo | Web / API | Text/image to 3D in ~8 seconds; 2-min refinement mode; 100+ template categories |
+| [**Seele AI**](https://www.seeles.ai/3d-generator) | Text prompt, reference image | GLB, OBJ, STL | Free starter credits, paid subscriptions | Web | Set a polygon budget before generation and edit materials on the resulting model |
 | [**3D AI Studio**](https://www.3daistudio.com/) | Text prompt, single/multi-view image | GLB, OBJ, FBX, STL | Free (limited); Paid: ~$29/mo | Web | Image-to-3D with multi-view support; texture refinement; API available |
 | [**MakerWorld Image to 3D**](https://makerworld.com/) | Single image (PNG/JPEG) | 3MF (Bambu-ready) | Free (10 exports/mo via Bambu account) | Web (MakerLab) | Powered by Tripo AI; integrated with Bambu Studio; basic editing (rotation, scale, base) |
 | [**Sloyd AI**](https://www.sloyd.ai/) | Text prompt, parameters | GLB, FBX, OBJ, STL | Free (limited); Paid: ~$9.99/mo | Web / API | Parametric hard-surface generation; clean topology; adjustable UV maps; game-ready assets |
